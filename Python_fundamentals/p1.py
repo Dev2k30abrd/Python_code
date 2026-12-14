@@ -8,3 +8,4 @@ print(first_name+" " "age is "+ age)
 #height
 height=input("Enter height:")
 print(first_name+" " "height is "+ height)
+           
