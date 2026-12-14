@@ -6,4 +6,4 @@ sum_1=a + b #Type conversion (implicit)
 print("sum is:", sum_1)
 
 sum_2=(a+int(b)) #Type casting (explicit)
-print("sum is:", sum_2)
+print("sum is:", sum_2)   
